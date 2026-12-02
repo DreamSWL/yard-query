@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>堆场箱号一站查 · 盐港 / 鸿港 / 港航</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-mark">YQ</div>
+      <div class="brand-text">
+        <h1>堆场箱号一站查</h1>
+        <p>盐港 · 鸿港 · 港航　三场站统一查询</p>
+      </div>
+    </div>
+    <div class="yard-pills" id="yardPills"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="search-card">
+    <form id="searchForm" autocomplete="off">
+      <div class="search-top">
+        <label class="search-label" for="cntr" id="searchLabel">集装箱号 / 箱主代码</label>
+        <div class="search-tabs" id="searchTabs">
+          <button type="button" class="tab active" data-by="cntr">按箱号</button>
+          <button type="button" class="tab" data-by="ship">按船公司</button>
+        </div>
+      </div>
+      <div class="search-row">
+        <div class="input-shell">
+          <svg class="input-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <input id="cntr" name="cntr" maxlength="11" placeholder="如 TGBU6530560，或只输 TGBU 查全部" spellcheck="false" autofocus>
+        </div>
+        <button type="submit" id="goBtn">查询</button>
+      </div>
+    </form>
+    <div class="search-foot">
+      <span class="hint" id="searchHint">11 位 = 精确查该箱；2–10 位 = 按前缀查同箱主的所有箱</span>
+      <span class="hint-sep">·</span>
+      <label class="switch"><input type="checkbox" id="scopeAll"><span>含已出场</span></label>
+      <span class="hint-sep">·</span>
+      <a class="linkbtn" id="exportBtn" href="javascript:void 0">导出 CSV</a>
+    </div>
+  </section>
+
+  <section class="summary" id="summary" hidden>
+    <div class="summary-item">
+      <span class="summary-num" id="sumTotal">0</span>
+      <span class="summary-cap">命中箱数</span>
+    </div>
+    <div class="summary-item">
+      <span class="summary-num" id="sumElapsed">0</span>
+      <span class="summary-cap">总耗时 ms</span>
+    </div>
+    <div class="summary-item summary-wide">
+      <span class="summary-cap">查询关键字</span>
+      <span class="summary-key" id="sumKey">-</span>
+    </div>
+  </section>
+
+  <section class="crossbar" id="crossYard" hidden></section>
+
+  <section class="grid" id="grid">
+    <div class="empty-state" id="emptyState">
+      <div class="empty-art">📦</div>
+      <p>输入箱号开始查询，三套系统的结果会并排显示</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>数据直连三套堆场系统数据库 · 盐港 / 鸿港 / 港航</span>
+  <a class="logout" href="/logout">退出</a>
+</footer>
+
+<script src="./app.js"></script>
+</body>
+</html>
