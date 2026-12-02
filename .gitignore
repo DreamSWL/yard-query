@@ -1,0 +1,17 @@
+# 含明文数据库密码，绝不提交
+config.json
+*.log
+logs/
+bin/
+tools/
+public-url.txt
+jar.txt
+pub2.txt
+*.png
+
+# 本地环境
+.env
+.env.*
+node_modules/
+.DS_Store
+Thumbs.db
