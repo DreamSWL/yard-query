@@ -1,0 +1,44 @@
+{
+  "port": 8787,
+  "host": "0.0.0.0",
+  "auth": {
+    "enabled": true,
+    "user": "yg",
+    "password": "",
+    "secret": "",
+    "ttlHours": 24
+  },
+  "timeoutMs": 20000,
+  "db": {
+    "server": "",
+    "port": 43020,
+    "user": "sa",
+    "password": "",
+    "options": { "encrypt": false, "trustServerCertificate": true, "useUTC": true },
+    "connectionTimeout": 20000,
+    "requestTimeout": 30000
+  },
+  "yards": {
+    "yangang": {
+      "label": "盐港",
+      "mode": "sql",
+      "database": "cntr_storage_yangang2",
+      "maxRecords": 200,
+      "source": "D:\\programYG"
+    },
+    "honggang": {
+      "label": "鸿港",
+      "mode": "sql",
+      "database": "cntr_storage_yangang2_b",
+      "maxRecords": 200,
+      "source": "D:\\programHG"
+    },
+    "ganghang": {
+      "label": "港航",
+      "mode": "sql",
+      "database": "cntr_storage_yangang",
+      "maxRecords": 200,
+      "source": "D:\\programGH"
+    }
+  }
+}
