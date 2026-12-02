@@ -1,0 +1,16 @@
+{
+  "name": "yard-query",
+  "version": "1.0.0",
+  "private": true,
+  "description": "三场站（盐港/鸿港/港航）集装箱聚合查询",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mssql": "^12.8.3"
+  }
+}
